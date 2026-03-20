@@ -1,0 +1,5 @@
+{
+  "name": "Suji's Grocery List",
+  "description": "A simple, mobile-first app to create and export English-Tamil grocery lists as PDFs.",
+  "requestFramePermissions": []
+}
